@@ -51287,6 +51287,160 @@
     "7 Year Warranty",
     "Bathroom Plumbing"
   ]
+},
+
+{
+  "id": "samsung-original-25w-usb-type-c-travel-adaptor-white",
+  "name": "Samsung Original 25W USB Type-C Travel Adapter Without Cable, White",
+  "brand": "Samsung",
+  "category": "Electronics",
+  "subCategory": "Mobile Phone Chargers and Adapters",
+  "price": 412,
+  "discountPrice": 412,
+  "discountRate": 76,
+  "mrp": 1699,
+  "rating": 4.4,
+  "reviews": 25615,
+  "shortLink": "https://link.amazon/B06KZA2Hj",
+  "fullLink": "https://www.amazon.in/dp/B0D2R2MXXJ?lv=shuf&social_share=cm_sw_r_mwn_dp_YJTM3C0BWKG3D4WCMYPX&channelId=704&plpRedirect=mhFallback&th=1&linkCode=ll2&tag=valdio-21&linkId=aece2d7a3c54c205a0d300bbfb0ceda0&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/512UVkoMMEL._SL1500_.jpg",
+  "description": "Samsung Original 25W USB Type-C Travel Adapter is designed to deliver Super Fast Charging to compatible smartphones, tablets and other USB Type-C devices. Featuring a compact design powered by GaN technology, it offers efficient charging with minimized standby power consumption of 5mW. Built-in safety protections help protect against overcurrent, short circuits and high temperatures. This variant comes in white colour without a charging cable.",
+  "features": [
+    "25W Super Fast Charging",
+    "USB Type-C charging port",
+    "Compact design powered by GaN technology",
+    "Minimized standby power consumption of 5mW",
+    "Overcurrent protection",
+    "Short-circuit protection",
+    "High-temperature protection",
+    "Low leakage protection",
+    "Supports PDO and PPS charging protocols",
+    "Compatible with supported Samsung Galaxy devices and other compatible USB Type-C devices",
+    "Original Samsung adapter as listed",
+    "Charging cable not included",
+    "Amazon's Choice",
+    "30K+ bought in the past month"
+  ],
+  "productDetails": {
+    "brand": "Samsung",
+    "productType": "Travel Adapter",
+    "modelStyle": "Without Cable 25W 2024",
+    "powerOutput": "25W",
+    "connectorType": "USB Type-C",
+    "colour": "White",
+    "technology": "GaN",
+    "cableIncluded": false,
+    "standbyPowerConsumption": "5mW",
+    "chargingProtocols": {
+      "PDO": "9V",
+      "PPS": "3.3–5.9V or 3.3–11.0V"
+    },
+    "compatibleDevices": [
+      "Google Pixel",
+      "Xiaomi",
+      "Motorola",
+      "iPhone",
+      "Samsung Galaxy Tab S Series",
+      "Samsung Galaxy Tab A Series",
+      "Samsung Galaxy S10",
+      "Samsung Galaxy M54",
+      "Samsung Galaxy M55",
+      "Samsung Galaxy A80",
+      "Samsung Galaxy A90",
+      "Samsung Galaxy S25",
+      "Samsung Galaxy S24"
+    ],
+    "warranty": "6 Months"
+  },
+  "recommendedUses": [
+    "Charging compatible Samsung Galaxy smartphones",
+    "Charging compatible Android smartphones",
+    "Charging compatible USB Type-C tablets",
+    "Charging compatible USB Type-C electronic devices",
+    "Travel and everyday charging"
+  ],
+  "usageInstructions": [
+    "Connect a compatible USB Type-C charging cable to the adapter.",
+    "Plug the adapter into a compatible electrical outlet.",
+    "Connect the other end of the cable to your device.",
+    "Use a compatible cable and device to achieve supported fast-charging speeds.",
+    "Disconnect the adapter when not in use."
+  ],
+  "availableVariants": [
+    {
+      "colour": "White",
+      "style": "Without Cable 25W 2024",
+      "price": 412,
+      "mrp": 1699
+    },
+    {
+      "colour": "Black",
+      "style": "Without Cable 25W 2024",
+      "price": 500,
+      "mrp": 1699
+    },
+    {
+      "style": "Without Cable 15W 2023"
+    },
+    {
+      "style": "With Cable 25W 2024"
+    },
+    {
+      "style": "Without Cable 35W 2023"
+    },
+    {
+      "style": "With Cable 45W 2024"
+    },
+    {
+      "style": "Without Cable 65W 2023"
+    },
+    {
+      "style": "Without Cable 25W 2023"
+    }
+  ],
+  "offers": {
+    "amazonPayWallet": "₹10 cashback offer available",
+    "amazonPayUpi": "₹25 cashback offer available",
+    "otherOffers": "Additional UPI payment benefits may be available; check Amazon for conditions."
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "10-day service centre replacement",
+    "warranty": "6 months"
+  },
+  "safetyInformation": {
+    "protections": [
+      "Overcurrent protection",
+      "Short-circuit protection",
+      "High-temperature protection",
+      "Low leakage protection"
+    ],
+    "precautions": [
+      "Use with compatible USB Type-C devices and cables.",
+      "Do not use if the adapter or charging port is damaged.",
+      "Keep away from water and excessive heat.",
+      "Use a suitable electrical outlet."
+    ]
+  },
+  "tags": [
+    "Samsung Original Charger",
+    "Samsung 25W Charger",
+    "USB Type C Adapter",
+    "Super Fast Charging",
+    "GaN Charger",
+    "Samsung Travel Adapter",
+    "25W Fast Charger",
+    "White Mobile Charger",
+    "Samsung Galaxy Charger",
+    "Type C Power Adapter",
+    "Phone Charging Adapter",
+    "Without Cable Charger",
+    "Compact Charger",
+    "6 Month Warranty"
+  ]
 }
 
 
