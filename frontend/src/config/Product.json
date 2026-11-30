@@ -51636,6 +51636,144 @@
     "Premium Tea Blend",
     "Tata Tea 1.5kg"
   ]
+},
+
+{
+  "id": "the-derma-co-sali-cinamide-anti-acne-face-wash-80ml",
+  "name": "The Derma Co Sali-Cinamide Anti-Acne Face Wash 80ml",
+  "brand": "The Derma Co",
+  "category": "Beauty and Personal Care",
+  "subCategory": "Face Wash and Cleansers",
+  "price": 222,
+  "discountPrice": 222,
+  "discountRate": 11,
+  "mrp": 249,
+  "rating": 4.2,
+  "reviews": 16351,
+  "shortLink": "https://link.amazon/B05QVHspl",
+  "fullLink": "https://www.amazon.in/Derma-Co-Sali-Cinamide-Anti-Acne-Niacinamide/dp/B0C3RBDLS1?crid=20MXTXPAQZYL2&dib=eyJ2IjoiMSJ9.N6jtITQXvyAfykFQVzLGCpgAUcX8YUh0wFki2YVNG8RjIJl5pOQLPhsVBefea10Iz6ra-rD5FgEcmJJ4DWfKLhmts0S0EDxA1bRbfl4fgGeVjw0NdAmASIVoClytrqOVErhYH7g3FJD5n6m8HoNjTG8xk0Odn-nyb5_vN1qTN9nxLjWQwQiCbAkKd6o02HHLqmyvm70VpKEPeXan9TFPDyZbwnr7PWAhzYa-W7ewcLh-hoMnpZur0WM4VdLAXue2UD6y_DGuMhufVbO3gOSRAaTRLsppya3pXsjRF3U_CB8.7-xi-3c0DdF3Ot43F8M6pU_MdE3rogFCx4NZqJrC2gk&dib_tag=se&keywords=The%2BDerma%2BCo%2BSali-Cinamide%2BAnti-Acne%2BFace%2BWash%2Bwith%2B2%25%2BSalicylic%2BAcid%2B%26%2B2%25%2BNiacinamide%2B-%2B80%2Bml%2B%7C%2BClears%2BAcne%2B%26%2BMarks%2B%7C%2BRemoves%2BExcess%2BOil&nsdOptOutParam=true&qid=1796057747&sprefix=the%2Bderma%2Bco%2Bsali-cinamide%2Banti-acne%2Bface%2Bwash%2Bwith%2B2%25%2Bsalicylic%2Bacid%2B%26%2B2%25%2Bniacinamide%2B-%2B80%2Bml%2Bclears%2Bacne%2B%26%2Bmarks%2Bremoves%2Bexcess%2Boil%2Caps%2C451&sr=8-6&th=1&linkCode=ll2&tag=valdio-21&linkId=5c423b55586884798d049afc83171610&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ILX3GZicL._SL1254_.jpg",
+  "description": "The Derma Co Sali-Cinamide Anti-Acne Face Wash is formulated with 2% Salicylic Acid and 2% Niacinamide to help fight acne, reduce the appearance of acne marks and remove excess oil. Its encapsulated Salicylic Acid helps exfoliate the skin and unclog pores, while Aquaxyl helps maintain skin moisture and reduce post-wash dryness. The formulation is suitable for all skin types and is free from mineral oil, dyes, parabens and sulfates.",
+  "features": [
+    "Contains 2% Salicylic Acid",
+    "Contains 2% Niacinamide",
+    "Helps fight acne and acne marks",
+    "Helps unclog pores",
+    "Encapsulated Salicylic Acid for gentle exfoliation",
+    "Helps remove excess oil",
+    "Aquaxyl helps maintain skin moisture",
+    "Helps reduce dryness after washing",
+    "Suitable for all skin types",
+    "Free from mineral oil, dyes, parabens and sulfates",
+    "Visible results claimed in 3–6 weeks",
+    "Amazon's Choice",
+    "20K+ bought in the past month"
+  ],
+  "productDetails": {
+    "brand": "The Derma Co",
+    "productType": "Anti-Acne Face Wash",
+    "variant": "Sali-Cinamide",
+    "netQuantity": "80ml",
+    "packSize": "Pack of 1",
+    "keyIngredients": [
+      "2% Salicylic Acid",
+      "2% Niacinamide",
+      "Aquaxyl"
+    ],
+    "skinType": "All Skin Types",
+    "skinConcerns": [
+      "Acne",
+      "Acne Marks",
+      "Excess Oil",
+      "Clogged Pores"
+    ],
+    "freeFrom": [
+      "Mineral Oil",
+      "Dyes",
+      "Parabens",
+      "Sulfates"
+    ],
+    "expiryOrUseBy": "1 January 2028"
+  },
+  "recommendedUses": [
+    "Cleansing acne-prone skin",
+    "Removing excess facial oil",
+    "Helping unclog pores",
+    "Reducing the appearance of acne marks",
+    "Daily facial cleansing as directed"
+  ],
+  "usageInstructions": [
+    "Wet your face with water.",
+    "Take a suitable amount of face wash on your palm.",
+    "Gently massage onto your face, avoiding the eye area.",
+    "Rinse thoroughly with water.",
+    "Follow the usage frequency mentioned on the product packaging."
+  ],
+  "availableVariants": [
+    {
+      "size": "80ml",
+      "pack": "Pack of 1",
+      "price": 222,
+      "mrp": 249,
+      "discountRate": 11
+    },
+    {
+      "size": "150ml",
+      "pack": "Pack of 1",
+      "price": 314,
+      "mrp": 549,
+      "discountRate": 43
+    },
+    {
+      "size": "150ml",
+      "pack": "Pack of 2",
+      "price": 629,
+      "mrp": 1098,
+      "discountRate": 43
+    },
+    {
+      "size": "200ml",
+      "pack": "Pack of 1",
+      "price": 419,
+      "mrp": 699,
+      "discountRate": 40
+    }
+  ],
+  "offers": {
+    "couponDiscount": "₹11.10 coupon discount applied"
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "Non-returnable"
+  },
+  "safetyInformation": {
+    "expiryDate": "1 January 2028",
+    "precautions": [
+      "For external use only.",
+      "Avoid contact with eyes.",
+      "Discontinue use if irritation occurs.",
+      "Follow the product packaging instructions.",
+      "Use sunscreen during daytime as part of your skincare routine."
+    ]
+  },
+  "tags": [
+    "The Derma Co",
+    "Sali-Cinamide",
+    "Anti Acne Face Wash",
+    "Salicylic Acid Face Wash",
+    "2% Salicylic Acid",
+    "2% Niacinamide",
+    "Acne Face Cleanser",
+    "Face Wash for Acne",
+    "Acne Marks",
+    "Oil Control Face Wash",
+    "Pore Cleansing",
+    "All Skin Types",
+    "80ml Face Wash",
+    "Daily Face Cleanser"
+  ]
 }
 
 
