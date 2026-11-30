@@ -52171,6 +52171,233 @@
     "Children's Mosquito Protection",
     "8ml Roll-On"
   ]
+},
+
+{
+  "id": "tata-sampann-pure-whole-cashews-500g",
+  "name": "Tata Sampann Pure Whole Cashews (Kaju) 500g",
+  "brand": "Tata Sampann",
+  "category": "Grocery",
+  "subCategory": "Dry Fruits and Nuts",
+  "price": 565,
+  "discountPrice": 565,
+  "discountRate": 23,
+  "mrp": 735,
+  "rating": 4.2,
+  "reviews": 11609,
+  "shortLink": "https://link.amazon/B06soZ3no",
+  "fullLink": "https://www.amazon.in/Tata-Sampann-Premium-Cashews-Whole/dp/B09GNSDZVW?crid=1DCGUNGGCT5QZ&dib=eyJ2IjoiMSJ9.O_kDhuSKHoF4xBA-hTAa79WmKFiarN-LTqL24hO1W6Riz3tAb0DU2V5QY8MDmMVcJyqwQar05Kls5KINOoqTleD-lbvT1JyMq1-ZssD6DSW5JTz7f_n6JQ54kpunH9XuDlkIJS476dbMev-vK_IFGw3WIfJ1MCYJKoHh1rrY5xY1_vKY8eFsEbvZpgggNIHFyT7IbZoMW0f-qie4h0oWzVu7g6mA-7vEvl4tdw8X5WNBFY_FlVFgTCl36WwjFsfU4KX6Ev0uZQv8hfqjzqfk8iXugA4QMFFWntSciE1pz-4.1JN_ZNIKN-BVzfQIMqqn4Mn8lSxMEa1qSK2mKV5Y_-8&dib_tag=se&keywords=kaju&qid=1796061530&sprefix=kaj%2Caps%2C406&sr=8-7&th=1&linkCode=ll2&tag=valdio-21&linkId=7eb9fd93cbd13c71ecc0b2b15da87357&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61+2aukYe5L._SL1200_.jpg",
+  "description": "Tata Sampann Pure Whole Cashews are premium whole kaju nuts with a delicious taste and crunchy texture. These deluxe-size cashews are a source of protein, magnesium and phosphorus. Suitable for everyday snacking, cooking, baking and preparing sweets, desserts and traditional Indian dishes.",
+  "features": [
+    "Premium quality whole cashews",
+    "Deluxe-size kaju nuts",
+    "Delicious taste and crunchy texture",
+    "Source of protein",
+    "Rich in magnesium and phosphorus as claimed in the listing",
+    "Suitable for everyday snacking",
+    "Useful for cooking, baking and desserts",
+    "500g pack",
+    "Amazon's Choice",
+    "60K+ bought in the past month"
+  ],
+  "productDetails": {
+    "brand": "Tata Sampann",
+    "productType": "Whole Cashews",
+    "commonName": "Kaju",
+    "netQuantity": "500g",
+    "packSize": "Pack of 1",
+    "form": "Whole Nuts",
+    "size": "Deluxe Size",
+    "texture": "Crunchy",
+    "nutritionalHighlights": [
+      "Protein",
+      "Magnesium",
+      "Phosphorus"
+    ],
+    "expiryOrUseBy": "13 January 2027"
+  },
+  "recommendedUses": [
+    "Everyday healthy snacking",
+    "Preparing Indian sweets and desserts",
+    "Adding to kheer and halwa",
+    "Cooking curries and gravies",
+    "Baking cakes and cookies",
+    "Adding to breakfast and snack recipes"
+  ],
+  "usageInstructions": [
+    "Enjoy directly as a snack.",
+    "Add whole cashews to your favourite recipes.",
+    "Use chopped cashews for garnishing sweets and desserts.",
+    "Store in an airtight container in a cool, dry place."
+  ],
+  "availableVariants": [
+    {
+      "size": "500g",
+      "pack": "Pack of 1",
+      "price": 565,
+      "mrp": 735,
+      "discountRate": 23
+    },
+    {
+      "size": "500g",
+      "pack": "Pack of 3",
+      "price": 1695,
+      "mrp": 2205,
+      "discountRate": 23
+    }
+  ],
+  "offers": {
+    "amazonPayWallet": "₹10 cashback offer available",
+    "amazonPayICICIBankCreditCard": "₹16 cashback offer available",
+    "amazonPayUpi": "₹25 cashback offer available"
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "Non-returnable"
+  },
+  "safetyInformation": {
+    "expiryDate": "13 January 2027",
+    "allergenInformation": "Contains cashew nuts. Avoid if allergic to tree nuts.",
+    "storage": "Store in an airtight container in a cool, dry place."
+  },
+  "tags": [
+    "Tata Sampann",
+    "Whole Cashews",
+    "Kaju",
+    "500g Cashews",
+    "Premium Cashew Nuts",
+    "Deluxe Size Cashews",
+    "Crunchy Nuts",
+    "Dry Fruits",
+    "Protein Rich Nuts",
+    "Magnesium",
+    "Phosphorus",
+    "Healthy Snacks",
+    "Cooking Ingredients",
+    "Indian Sweets Ingredients"
+  ]
+},
+
+{
+  "id": "khetika-premium-arabian-dates-500g",
+  "name": "Khetika Premium Arabian Dates (Khajur) 500g",
+  "brand": "Khetika",
+  "category": "Grocery",
+  "subCategory": "Dry Fruits and Dates",
+  "price": 130,
+  "discountPrice": 130,
+  "discountRate": 57,
+  "mrp": 299,
+  "rating": 3.5,
+  "reviews": 274,
+  "shortLink": "https://link.amazon/B04ueHmTP",
+  "fullLink": "https://www.amazon.in/Khetika-Premium-Arabian-Khajoor-Healthy/dp/B0G43FQ5Q9?dib=eyJ2IjoiMSJ9.fEeTWjST-GjQv1ffQ8TcEXHB1orZFl3MXUGSCpxPcgJtuOeOyX9ss1wTN0NUZCIvgoEpb2hqcsLBeBwH1-j13ldWAsUEkQglmrEvms28GOz_pFfnCccdfw6tYc6eHxYxdNF9fLn60bqW-cHeHSnBWyK32nNn4OtxOvnse2vZx0XOQUDWhS1uXNsqwacEL2jeZ8XUdI3MSxrR8vPSFRUo0lwnbuVXNqgt-oC3jSt2841aNrlJtPhiHhKrdxTKtjPCPEjURXWpBtopHtHc8RISvOieuCa_oC0ta2ewimjWUQ8.f-ndu-RRDZbw3skrh18fD4eCkgr6Yd9hg91yFH4yXbo&dib_tag=se&keywords=dates&qid=1796061597&sr=8-18&th=1&linkCode=ll2&tag=valdio-21&linkId=5ce15981821abcee672f0122cc2c622e&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61WbF-ipESL._SL1000_.jpg",
+  "description": "Khetika Premium Arabian Dates are fresh dates suitable for everyday snacking and use in various recipes. Also known as Khajur or Khajoor, these dates are marketed as a source of fibre and iron with no added sugar. Their naturally sweet taste makes them suitable for desserts, smoothies and traditional Indian dishes.",
+  "features": [
+    "Premium Arabian dates",
+    "500g pack",
+    "Fresh dates as described in the listing",
+    "No added sugar",
+    "Source of dietary fibre",
+    "Contains iron",
+    "Naturally sweet taste",
+    "Suitable for everyday snacking",
+    "Can be used in desserts and recipes",
+    "5K+ bought in the past month"
+  ],
+  "productDetails": {
+    "brand": "Khetika",
+    "productType": "Arabian Dates",
+    "commonNames": [
+      "Khajur",
+      "Khajoor",
+      "Dates"
+    ],
+    "netQuantity": "500g",
+    "packSize": "Pack of 1",
+    "type": "Dry Fruits",
+    "addedSugar": "No Added Sugar",
+    "nutritionalHighlights": [
+      "Fibre",
+      "Iron"
+    ],
+    "expiryOrUseBy": "24 March 2027"
+  },
+  "recommendedUses": [
+    "Daily healthy snacking",
+    "Preparing smoothies and shakes",
+    "Adding to breakfast and cereals",
+    "Making desserts and sweets",
+    "Preparing traditional Indian recipes",
+    "Natural sweetening in homemade recipes"
+  ],
+  "usageInstructions": [
+    "Wash or inspect dates before consumption.",
+    "Enjoy directly as a snack.",
+    "Remove the seed before eating if present.",
+    "Chop and add to desserts, smoothies or breakfast recipes.",
+    "Store in a cool, dry place and follow the storage instructions on the package."
+  ],
+  "availableVariants": [
+    {
+      "size": "500g",
+      "pack": "Pack of 1",
+      "price": 130,
+      "mrp": 299,
+      "discountRate": 57
+    },
+    {
+      "size": "500g",
+      "pack": "Pack of 2",
+      "price": 260,
+      "mrp": 598,
+      "discountRate": 57
+    },
+    {
+      "size": "500g",
+      "pack": "Pack of 3",
+      "price": 390,
+      "mrp": 897,
+      "discountRate": 57
+    }
+  ],
+  "offers": {
+    "amazonPayUpi": "₹25 cashback offer available"
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "Non-returnable"
+  },
+  "safetyInformation": {
+    "expiryDate": "24 March 2027",
+    "storage": "Store according to the instructions on the product packaging.",
+    "allergenInformation": null
+  },
+  "tags": [
+    "Khetika",
+    "Arabian Dates",
+    "Premium Dates",
+    "Khajur",
+    "Khajoor",
+    "500g Dates",
+    "Dry Fruits",
+    "Fresh Dates",
+    "No Added Sugar",
+    "Fibre Rich Food",
+    "Iron Rich Food",
+    "Healthy Snacks",
+    "Natural Sweetener",
+    "Dates for Desserts",
+    "Dates for Smoothies"
+  ]
 }
 
 
