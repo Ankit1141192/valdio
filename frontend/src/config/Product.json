@@ -51442,6 +51442,202 @@
     "6 Month Warranty"
   ]
 }
+,
+
+{
+  "id": "jivo-cold-pressed-kachi-ghani-mustard-oil-1l",
+  "name": "JIVO Cold Pressed Kachi Ghani Mustard Oil 1 Litre",
+  "brand": "JIVO",
+  "category": "Grocery",
+  "subCategory": "Cooking Oils and Vinegars",
+  "price": 199,
+  "discountPrice": 199,
+  "discountRate": 0,
+  "mrp": 199,
+  "rating": 4.0,
+  "reviews": 5851,
+  "shortLink": "https://link.amazon/B0grsE4IQ",
+  "fullLink": "https://www.amazon.in/dp/B09NYCSQLF?lv=shuf&social_share=cm_sw_r_ud_dp_9YSFVS24X4WR5PK9T9WF&channelId=704&plpRedirect=mhFallback&th=1&linkCode=ll2&tag=valdio-21&linkId=516fe378ba44eda69c5128a7a6cf52bd&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71miK5X1cuL._SL1500_.jpg",
+  "description": "JIVO Cold Pressed Kachi Ghani Mustard Oil is made using the traditional cold-press extraction method. This mustard oil is high in monounsaturated fats (MUFA) and fortified with Vitamins A and D. It is described as cholesterol-free and trans-fat-free, making it suitable for various cooking applications including frying, roasting, tempering, sauteing and pickling.",
+  "features": [
+    "Cold pressed Kachi Ghani mustard oil",
+    "High in monounsaturated fats (MUFA)",
+    "Fortified with Vitamin A and Vitamin D",
+    "Cholesterol-free as claimed by the brand",
+    "Trans-fat-free as claimed by the brand",
+    "Suitable for frying and roasting",
+    "Ideal for tempering and sauteing",
+    "Suitable for traditional Indian cooking",
+    "Can be used for pickling",
+    "1 litre pack (Pack of 1)"
+  ],
+  "productDetails": {
+    "brand": "JIVO",
+    "productType": "Cold Pressed Mustard Oil",
+    "oilType": "Kachi Ghani Mustard Oil",
+    "extractionMethod": "Cold Pressed",
+    "netQuantity": "1 Litre",
+    "packSize": "Pack of 1",
+    "fortification": [
+      "Vitamin A",
+      "Vitamin D"
+    ],
+    "fatContent": "High in MUFA",
+    "cholesterol": "Free as claimed by the brand",
+    "transFat": "Free as claimed by the brand",
+    "countryOfOrigin": null
+  },
+  "recommendedUses": [
+    "Frying",
+    "Roasting",
+    "Tempering (Tadka)",
+    "Sauteing",
+    "Pickling",
+    "Everyday Indian cooking"
+  ],
+  "usageInstructions": [
+    "Use for everyday cooking according to your recipe.",
+    "Suitable for frying, roasting and tempering.",
+    "Store in a cool and dry place.",
+    "Keep the bottle tightly closed after use.",
+    "Follow the storage and usage instructions printed on the packaging."
+  ],
+  "availableVariants": [
+    {
+      "size": "1 Litre",
+      "pack": "Pack of 1",
+      "price": 199,
+      "availability": "Temporarily out of stock"
+    },
+    {
+      "size": "5 Litre",
+      "pack": "Pack of 1",
+      "price": 1029,
+      "mrp": 1250,
+      "discountRate": 18,
+      "pricePerLitre": 205.80,
+      "availability": "Price displayed on Amazon; stock status not confirmed"
+    }
+  ],
+  "offers": {},
+  "deliveryInfo": {
+    "availability": "Temporarily out of stock for 1 litre",
+    "delivery": null,
+    "fulfilment": null,
+    "amazonDelivered": null,
+    "payOnDelivery": null,
+    "returnPolicy": "Returns policy available on Amazon; check product listing"
+  },
+  "safetyInformation": {
+    "storage": "Store in a cool and dry place away from direct sunlight.",
+    "handling": "Keep the bottle sealed when not in use.",
+    "usage": "Follow the product packaging instructions."
+  },
+  "tags": [
+    "JIVO",
+    "Mustard Oil",
+    "Kachi Ghani Oil",
+    "Cold Pressed Mustard Oil",
+    "Cooking Oil",
+    "Indian Cooking Oil",
+    "Mustard Oil 1 Litre",
+    "Vitamin A Fortified Oil",
+    "Vitamin D Fortified Oil",
+    "MUFA Rich Oil",
+    "Frying Oil",
+    "Tempering Oil",
+    "Pickling Oil",
+    "JIVO Mustard Oil"
+  ]
+},
+
+{
+  "id": "tata-tea-premium-desh-ki-chai-1-5kg",
+  "name": "Tata Tea Premium Desh Ki Chai Black Tea 1.5kg",
+  "brand": "Tata Tea",
+  "category": "Grocery",
+  "subCategory": "Tea and Coffee",
+  "price": 508,
+  "discountPrice": 508,
+  "discountRate": 22,
+  "mrp": 650,
+  "rating": 4.3,
+  "reviews": 36500,
+  "shortLink": "https://link.amazon/B0bpUUP6N",
+  "fullLink": "https://www.amazon.in/dp/B08H654828?lv=shuf&social_share=cm_sw_r_ud_dp_SJ7SG46ZH8WV579Z73E3&channelId=704&plpRedirect=mhFallback&linkCode=ll2&tag=valdio-21&linkId=edeed53de48c4a93781d627c84364de5&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61-egYVRN5L._SL1200_.jpg",
+  "description": "Tata Tea Premium Desh Ki Chai is a unique blend crafted for chai lovers across India. This black tea blend is designed for preparing traditional Indian chai and enjoying a refreshing tea experience. The 1.5kg pack is suitable for regular household consumption.",
+  "features": [
+    "Tata Tea Premium Desh Ki Chai",
+    "Unique blend crafted for chai lovers across India",
+    "Black tea",
+    "1.5kg pack",
+    "Suitable for preparing traditional Indian chai",
+    "22% savings on the displayed MRP",
+    "30K+ bought in the past month on Amazon",
+    "Trusted Tata Tea brand"
+  ],
+  "productDetails": {
+    "brand": "Tata Tea",
+    "productType": "Black Tea",
+    "productLine": "Tata Tea Premium",
+    "blend": "Desh Ki Chai",
+    "netQuantity": "1.5kg",
+    "teaType": "Black Tea",
+    "packSize": "1 Pack",
+    "countryOfOrigin": null
+  },
+  "recommendedUses": [
+    "Daily Indian chai",
+    "Morning tea",
+    "Evening tea",
+    "Preparing milk tea",
+    "Serving tea to family and guests"
+  ],
+  "usageInstructions": [
+    "Boil fresh water in a saucepan.",
+    "Add tea leaves according to your preferred strength.",
+    "Add milk and sugar as desired.",
+    "Simmer until the desired colour and flavour develop.",
+    "Strain and serve hot."
+  ],
+  "availableVariants": [],
+  "offers": {
+    "amazonPayWallet": "₹10 cashback offer available",
+    "amazonPayICICIBankCreditCard": "₹15 cashback offer available",
+    "amazonPayUpi": "₹25 cashback offer available"
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "Non-returnable",
+    "secureTransaction": true,
+    "taxes": "Inclusive of all taxes"
+  },
+  "safetyInformation": {
+    "storage": "Store in a cool and dry place.",
+    "maintenance": "Keep the tea pack tightly sealed after opening.",
+    "handling": "Protect from moisture, heat and direct sunlight."
+  },
+  "tags": [
+    "Tata Tea",
+    "Tata Tea Premium",
+    "Desh Ki Chai",
+    "Black Tea",
+    "Indian Tea",
+    "Tea Powder",
+    "1.5kg Tea Pack",
+    "Daily Chai",
+    "Milk Tea",
+    "Indian Beverage",
+    "Premium Tea Blend",
+    "Tata Tea 1.5kg"
+  ]
+}
+
 
 
 ]
