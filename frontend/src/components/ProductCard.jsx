@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import AddToCartButton from "./AddToCartButton";
 import ShareIcon from "../assets/share.svg";
 import { useAuth } from "../context/AuthContext.jsx";
+import { getCategoryName } from "../config/categories";
 
 const ProductCard = ({
   product,
@@ -12,7 +13,8 @@ const ProductCard = ({
   onClick,
   onAddToCart,
 }) => {
-  const isFavorited = favorites?.has?.(product.id) || false;
+  const productId = product.id || product._id;
+  const isFavorited = favorites?.has?.(productId) || false;
   const [copied, setCopied] = useState(false);
   const [showShareMenu, setShowShareMenu] = useState(false);
   const { API, token } = useAuth();
@@ -41,10 +43,22 @@ const ProductCard = ({
     window.open(targetUrl, "_blank");
   };
 
-  const originalPrice = product.price;
-  const discountedPrice = product.discountPrice ?? product.price;
-
-  const hasDiscount = discountedPrice < originalPrice;
+  const originalPrice =
+    typeof product.price === "number" && !Number.isNaN(product.price)
+      ? product.price
+      : null;
+  const rawDiscounted = product.discountPrice ?? product.price;
+  const discountedPrice =
+    typeof rawDiscounted === "number" && !Number.isNaN(rawDiscounted)
+      ? rawDiscounted
+      : null;
+  const hasDiscount =
+    originalPrice !== null &&
+    discountedPrice !== null &&
+    originalPrice > 0 &&
+    discountedPrice < originalPrice;
+  const hasRating =
+    typeof product.rating === "number" && !Number.isNaN(product.rating);
 
   return (
     <motion.div
@@ -182,15 +196,21 @@ const ProductCard = ({
       <div className="flex flex-col flex-1">
         <div className="flex items-center justify-between mb-2">
           <span className="text-[10px] font-bold tracking-[0.1em] text-primary uppercase">
-            {product.category}
+            {getCategoryName(product.category)}
           </span>
 
-          <div className="flex items-center gap-1">
-            <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
-            <span className="text-[11px] font-bold text-slate-600">
-              {product.rating}
+          {hasRating ? (
+            <div className="flex items-center gap-1">
+              <Star className="w-3 h-3 fill-amber-400 text-amber-400" />
+              <span className="text-[11px] font-bold text-slate-600">
+                {product.rating}
+              </span>
+            </div>
+          ) : (
+            <span className="text-[10px] font-bold text-slate-400 uppercase">
+              New
             </span>
-          </div>
+          )}
         </div>
 
         <h4 className="text-base font-bold text-slate-900 mb-3 line-clamp-2 leading-tight group-hover:text-primary transition-colors flex-1">
@@ -200,14 +220,22 @@ const ProductCard = ({
         {/* Price */}
         <div className="flex items-end justify-between mt-auto">
           <div className="flex flex-col">
-            {hasDiscount && (
-              <span className="text-xs text-slate-400 line-through font-medium">
-                ₹{originalPrice.toLocaleString()}
+            {discountedPrice !== null ? (
+              <>
+                {hasDiscount && (
+                  <span className="text-xs text-slate-400 line-through font-medium">
+                    ₹{originalPrice.toLocaleString()}
+                  </span>
+                )}
+                <span className="text-xl font-black text-slate-950">
+                  ₹{discountedPrice.toLocaleString()}
+                </span>
+              </>
+            ) : (
+              <span className="text-sm font-bold text-primary">
+                Check Price on {product.partner || "Amazon"}
               </span>
             )}
-            <span className="text-xl font-black text-slate-950">
-              ₹{discountedPrice.toLocaleString()}
-            </span>
           </div>
 
           <div className="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 group-hover:bg-primary group-hover:text-white group-hover:border-primary transition-all">

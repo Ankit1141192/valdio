@@ -18257,7 +18257,7 @@
 },
 
 {
-  "id": "divyakosh-lotus-jhumka-pink-raani-6pcs",
+  "id": "divyakosh-lotus-jhumka-pink-raani-6pcs-2",
   "name": "Divyakosh Lotus Hanging for Decoration | Handmade Wall Decor with Jhumki Style | Set of 6 Pink/Rani",
   "brand": "Divyakosh",
   "category": "home decor",
@@ -33933,7 +33933,7 @@
 },
 
 {
-  "id": "betadine-10-wv-povidone-iodine-solution-100ml",
+  "id": "betadine-10-wv-povidone-iodine-solution-100ml-2",
   "name": "Betadine 10% w/v - Bottle of 100 ml Standardised Microbial Solution",
   "brand": "BETADINE",
   "category": "healthcare",
@@ -40589,7 +40589,7 @@
 },
 
 {
-  "id": "organic-tattva-brown-sugar-1kg",
+  "id": "organic-tattva-brown-sugar-1kg-2",
   "name": "Organic Tattva Brown Sugar 1kg | USDA Certified Natural Brown Sugar for Healthy Sweetening | Organically Processed from Fresh Sugarcane",
   "brand": "Organic Tattva",
   "category": "grocery",
@@ -43368,7 +43368,7 @@
 },
 
 {
-  "id": "motorola-g57-power-5g-corsair-8gb-128gb",
+  "id": "motorola-g57-power-5g-corsair-8gb-128gb-2",
   "name": "Motorola G57 Power 5G (Corsair, 8GB RAM, 128GB Storage)",
   "brand": "Motorola",
   "category": "Electronics",
@@ -52398,7 +52398,114 @@
     "Dates for Desserts",
     "Dates for Smoothies"
   ]
+},
+{
+  "id": "prestige-3-litre-triply-svachh-handi-pressure-cooker",
+  "name": "Prestige 3 Litre Triply Svachh Handi Outer Lid Pressure Cooker",
+  "brand": "Prestige",
+  "category": "Home & Kitchen",
+  "subCategory": "Pressure Cookers",
+  "price": null,
+  "discountPrice": null,
+  "discountRate": null,
+  "mrp": null,
+  "rating": null,
+  "reviews": 468,
+  "shortLink": "https://link.amazon/B09pTWXxZ",
+  "fullLink": "https://www.amazon.in/dp/B0C4B8FY68?lv=shuf&social_share=cm_sw_r_ud_dp_2G0DTV6MZQCGCBV053EX&channelId=704&plpRedirect=mhFallback&linkCode=ll2&tag=valdio-21&linkId=d7978f09f3ea60c2d0dc11d362cdc679&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51irubed2WL._SL1200_.jpg",
+  "description": "The Prestige 3 Litre Triply Svachh Handi Outer Lid Pressure Cooker is designed for convenient everyday cooking. It features a triply body for even heat distribution, a deep outer lid for spillage control, and compatibility with both gas stoves and induction cooktops. The cooker also includes a gasket release system and comes with a 5-year warranty. It is ISI certified.",
+  "features": [
+    "3 litre capacity",
+    "Triply body for even heating",
+    "Deep outer lid for spillage control",
+    "Gas stove compatible",
+    "Induction cooktop compatible",
+    "Gasket Release System",
+    "5 years manufacturer warranty",
+    "ISI certified",
+    "Prestige branded pressure cooker",
+    "400+ bought in the past month",
+    "Amazon's Choice"
+  ],
+  "productDetails": {
+    "brand": "Prestige",
+    "productType": "Triply Svachh Handi Pressure Cooker",
+    "capacity": "3 Litre",
+    "lidType": "Outer Lid",
+    "bodyMaterial": "Triply",
+    "heatingCompatibility": [
+      "Gas Stove",
+      "Induction Cooktop"
+    ],
+    "specialFeatures": [
+      "Deep Lid",
+      "Gasket Release System",
+      "Even Heat Distribution",
+      "Spillage Control"
+    ],
+    "certification": "ISI Certified",
+    "warranty": "5 Years"
+  },
+  "recommendedUses": [
+    "Everyday home cooking",
+    "Preparing rice and pulao",
+    "Cooking dal and pulses",
+    "Preparing vegetables",
+    "Cooking curries and gravies",
+    "Preparing one-pot meals"
+  ],
+  "usageInstructions": [
+    "Read the manufacturer's instruction manual before first use.",
+    "Check the gasket and safety components before cooking.",
+    "Add ingredients and liquid according to the recommended capacity.",
+    "Close and lock the outer lid properly before heating.",
+    "Use only compatible gas or induction cooktops.",
+    "Allow pressure to release safely before opening the lid.",
+    "Clean and dry the cooker after use."
+  ],
+  "availableVariants": [],
+  "offers": {
+    "amazonPayICICICreditCard": "₹98 offer displayed on Amazon",
+    "upiOffer": "Up to ₹32.70 worth of rewards on eligible UPI payments",
+    "noCostEmi": "No Cost EMI available",
+    "emiStartingPrice": 115,
+    "amazonBusinessSavings": "Up to 4% savings for eligible Amazon Business customers"
+  },
+  "deliveryInfo": {
+    "delivery": null,
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": null,
+    "returnPolicy": null
+  },
+  "safetyInformation": {
+    "certification": "ISI Certified",
+    "warranty": "5 Years",
+    "safetyFeatures": [
+      "Gasket Release System"
+    ],
+    "usage": "Follow the manufacturer's safety and operating instructions."
+  },
+  "tags": [
+    "Prestige",
+    "Pressure Cooker",
+    "3 Litre Pressure Cooker",
+    "Triply Pressure Cooker",
+    "Svachh Handi",
+    "Outer Lid Cooker",
+    "Kitchen Appliances",
+    "Home and Kitchen",
+    "Induction Compatible Cooker",
+    "Gas Stove Compatible",
+    "ISI Certified",
+    "Gasket Release System",
+    "5 Years Warranty",
+    "Triply Cookware",
+    "Prestige Cooker"
+  ]
 }
+
 
 
 

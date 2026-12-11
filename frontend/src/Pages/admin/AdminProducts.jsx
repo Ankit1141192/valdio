@@ -171,9 +171,13 @@ const AdminProducts = () => {
                     </span>
                   </td>
                   <td className="px-6 py-4">
-                    <div className="font-black text-slate-900">₹{p.price.toLocaleString("en-IN")}</div>
-                    {p.discountPrice && p.discountPrice !== p.price && (
-                      <div className="text-[10px] text-slate-400 line-through font-medium">₹{p.discountPrice.toLocaleString("en-IN")}</div>
+                    <div className="font-black text-slate-900">
+                      {typeof p.price === "number" ? `₹${p.price.toLocaleString("en-IN")}` : "—"}
+                    </div>
+                    {typeof p.discountPrice === "number" && p.discountPrice !== p.price && (
+                      <div className="text-[10px] text-slate-400 line-through font-medium">
+                        ₹{p.discountPrice.toLocaleString("en-IN")}
+                      </div>
                     )}
                   </td>
                   <td className="px-6 py-4">

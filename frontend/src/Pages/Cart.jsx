@@ -214,7 +214,8 @@ const Cart = () => {
       .map(([id, qty]) => {
         const product = products.find((p) => p.id === id);
         if (!product) return null;
-        const price = product.discountPrice || product.price;
+        const rawPrice = product.discountPrice ?? product.price;
+        const price = typeof rawPrice === "number" && !Number.isNaN(rawPrice) ? rawPrice : 0;
         return { product, qty: Number(qty) || 1, price };
       })
       .filter(Boolean);

@@ -11,11 +11,20 @@ import products from "../config/Product.json";
 
 const HomePage = () => {
   const flashDeals = products
-    .filter((p) => p.discountPrice && p.discountPrice < p.price)
+    .filter(
+      (p) =>
+        typeof p.discountPrice === "number" &&
+        typeof p.price === "number" &&
+        p.discountPrice < p.price
+    )
     .slice(0, 4);
 
   const featured = products
-    .filter((p) => (p.badge && String(p.badge).trim()) || p.rating >= 4.5)
+    .filter(
+      (p) =>
+        (p.badge && String(p.badge).trim()) ||
+        (typeof p.rating === "number" && p.rating >= 4.5)
+    )
     .slice(0, 4);
 
   const newArrivals = [...products].slice(-4);

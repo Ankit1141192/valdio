@@ -1,6 +1,7 @@
 import React from "react";
 import { useParams, useNavigate, Link } from "react-router-dom";
 import products from "../config/Product.json";
+import { matchesCategory, getCategoryName } from "../config/categories";
 import ProductCard from "../components/ProductCard";
 import useLocalFavorites from "../hooks/useLocalFavorites";
 import { useCart } from "../context/CartContext.jsx";
@@ -12,9 +13,11 @@ const CategoryProducts = () => {
   const { favorites, toggleFavorite } = useLocalFavorites("favorites");
   const { addToCart } = useCart();
 
-  // Filter products by category
-  const filteredProducts = products.filter(
-    (item) => item.category.toLowerCase() === category.toLowerCase()
+  const categoryTitle = getCategoryName(category);
+
+  // Filter products by category (supports canonical keys, names, and raw aliases)
+  const filteredProducts = products.filter((item) =>
+    matchesCategory(item.category, category)
   );
 
   // Navigate to product details page
@@ -28,10 +31,10 @@ const CategoryProducts = () => {
         {/* Header */}
         <div className="text-center mb-10">
           <h2 className="text-4xl font-bold text-gray-900 capitalize">
-            {category} Products
+            {categoryTitle} Products
           </h2>
           <p className="text-gray-600 mt-2">
-            Showing {filteredProducts.length} product(s) in {category}.
+            Showing {filteredProducts.length} product(s) in {categoryTitle}.
           </p>
         </div>
 

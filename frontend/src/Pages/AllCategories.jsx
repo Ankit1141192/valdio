@@ -88,7 +88,7 @@ const AllCategories = () => {
                   key={cat.key}
                   onClick={() => {
                     // Navigate to products page with category filter
-                    navigate(`/products?category=${cat.key}`);
+                    navigate(`/products?category=${encodeURIComponent(cat.key)}`);
                   }}
                   className="flex flex-col items-center group"
                 >
