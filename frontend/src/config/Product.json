@@ -54634,6 +54634,146 @@
     "Breathable Bedding",
     "Hypoallergenic"
   ]
+},
+
+{
+  "id": "meyer-preseasoned-cast-iron-roti-tawa-26cm",
+  "name": "Meyer Pre-Seasoned Cast Iron Roti, Chapati and Dosa Tawa Pan with Stick Handle, 26cm",
+  "brand": "Meyer",
+  "category": "Home and Kitchen",
+  "subCategory": "Cookware and Tawa Pans",
+  "price": 1900,
+  "discountPrice": 1900,
+  "discountRate": 26,
+  "mrp": 2575,
+  "rating": 4.0,
+  "reviews": 4851,
+  "shortLink": "https://link.amazon/B0cAwdfN6",
+  "fullLink": "https://www.amazon.in/gp/product/B07N1HHY59?smid=A38I866HKW7Y33&th=1&linkCode=ll2&tag=valdio-21&linkId=c4d262c648239010947d18d8b260dd18&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61FJbYQK+vL._SL1500_.jpg",
+  "description": "Meyer Pre-Seasoned Cast Iron Tawa is designed for preparing crispy dosas, soft rotis, chapatis and other Indian dishes. Made from cast iron with a one-piece construction, it has no screws or welded joints. The cooking surface is pre-seasoned with 100% vegetable oil and has no enamel or chemical coating. Regular seasoning helps develop a natural non-stick surface for low-oil cooking. It is compatible with gas stovetops and comes with a canvas grip for easier handling. The product includes a lifetime warranty as stated by the brand.",
+  "features": [
+    "Premium cast iron construction",
+    "26cm cooking surface",
+    "Pre-seasoned with 100% vegetable oil",
+    "No enamel or chemical coating",
+    "One-piece unibody design without screws or weld joints",
+    "Regular seasoning helps develop a natural non-stick surface",
+    "Suitable for low-oil cooking",
+    "Ideal for roti, chapati and dosa preparation",
+    "Compatible with gas stovetops",
+    "Not compatible with induction cooktops",
+    "Includes canvas grip for easy handling",
+    "No lid included",
+    "Lifetime warranty as claimed by the brand",
+    "Amazon's Choice",
+    "300+ bought in the past month"
+  ],
+  "productDetails": {
+    "brand": "Meyer",
+    "productType": "Cast Iron Tawa",
+    "variant": "26cm Roti Tawa",
+    "material": "Cast Iron",
+    "colour": "Black",
+    "diameter": "26cm",
+    "shape": "Flat",
+    "preSeasoned": true,
+    "seasoningMaterial": "100% Vegetable Oil",
+    "construction": "One-Piece Unibody",
+    "handleType": "Stick Handle",
+    "handleGrip": "Canvas Grip",
+    "cooktopCompatibility": [
+      "Gas Stovetop"
+    ],
+    "inductionCompatible": false,
+    "lidIncluded": false,
+    "warranty": "Lifetime Warranty as stated by the brand"
+  },
+  "recommendedUses": [
+    "Preparing roti and chapati",
+    "Making dosa and crispy dosa",
+    "Cooking paratha",
+    "Preparing uttapam",
+    "Cooking traditional Indian flatbreads",
+    "Low-oil cooking"
+  ],
+  "usageInstructions": [
+    "Wash and dry the tawa before first use according to the manufacturer's instructions.",
+    "Preheat gradually before cooking.",
+    "Use a suitable amount of oil or ghee while cooking.",
+    "After washing, dry thoroughly to prevent rust.",
+    "Apply a thin layer of cooking oil after cleaning.",
+    "Maintain the seasoning regularly for better cooking performance.",
+    "Use the canvas grip carefully when handling the hot pan."
+  ],
+  "availableVariants": [
+    {
+      "size": "24cm Dosa Tawa",
+      "price": 2099,
+      "mrp": 2475,
+      "discountRate": 15
+    },
+    {
+      "size": "26cm Roti Tawa",
+      "price": 1900,
+      "mrp": 2575,
+      "discountRate": 26
+    },
+    {
+      "size": "28cm Dosa Tawa",
+      "price": 2063,
+      "mrp": 2775,
+      "discountRate": 26
+    },
+    {
+      "size": "30cm Dosa Tawa",
+      "price": 3275,
+      "mrp": null,
+      "discountRate": null
+    }
+  ],
+  "offers": {
+    "amazonPayICICIBankCreditCard": "₹57 cashback offer available",
+    "amazonPayUpi": "₹25 cashback offer available",
+    "emi": "No Cost EMI available; starts at ₹67",
+    "otherOffers": "UPI payment benefits may be available; check Amazon for conditions."
+  },
+  "deliveryInfo": {
+    "delivery": "Free delivery",
+    "fulfilment": "Fulfilled by Amazon",
+    "amazonDelivered": true,
+    "payOnDelivery": true,
+    "returnPolicy": "10-day returnable",
+    "warranty": "Lifetime warranty as stated by the brand"
+  },
+  "safetyInformation": {
+    "precautions": [
+      "Use only on compatible gas stovetops.",
+      "Not suitable for induction cooktops.",
+      "The tawa becomes hot during cooking; handle with care.",
+      "Use the canvas grip carefully and avoid touching hot surfaces.",
+      "Dry thoroughly after washing to prevent rust.",
+      "Keep away from children while hot."
+    ],
+    "maintenance": "Regular seasoning is recommended to maintain the natural cooking surface."
+  },
+  "tags": [
+    "Meyer",
+    "Cast Iron Tawa",
+    "Pre Seasoned Tawa",
+    "26cm Roti Tawa",
+    "Cast Iron Dosa Tawa",
+    "Chapati Tawa",
+    "Roti Maker Pan",
+    "Indian Cookware",
+    "Iron Tawa",
+    "Gas Stove Tawa",
+    "Natural Non Stick Tawa",
+    "Chemical Free Cookware",
+    "Vegetable Oil Seasoned",
+    "Flat Dosa Tawa",
+    "Lifetime Warranty"
+  ]
 }
 
 
