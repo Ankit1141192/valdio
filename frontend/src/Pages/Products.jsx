@@ -12,7 +12,11 @@ import {
 } from "lucide-react";
 import ProductCard from "../components/ProductCard";
 import products from "../config/Product.json";
-import categories from "../config/categories";
+import categories, {
+  matchesCategory,
+  resolveCategoryKey,
+  getCategoryName,
+} from "../config/categories";
 import useLocalFavorites from "../hooks/useLocalFavorites";
 import { useCart } from "../context/CartContext";
 import { useAuth } from "../context/AuthContext";
@@ -31,7 +35,6 @@ const Products = () => {
   const mobileCategoryRef = useRef(null);
 
   const [productsList, setProductsList] = useState(products);
-  const [loadingProducts, setLoadingProducts] = useState(false);
 
   const [search, setSearch] = useState(searchParams.get("search") || "");
   const [categoryFilter, setCategoryFilter] = useState(searchParams.get("category") || "");
@@ -40,7 +43,44 @@ const Products = () => {
   const [view, setView] = useState("grid");
   const [currentPage, setCurrentPage] = useState(1);
 
-  // Sync filter states with URL params and load products
+  const maxProductPrice = useMemo(() => {
+    const maxFound = productsList.reduce((max, p) => {
+      const val = p.discountPrice ?? p.price;
+      return typeof val === "number" && val > max ? val : max;
+    }, 10000);
+    return Math.ceil(maxFound / 1000) * 1000;
+  }, [productsList]);
+
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [priceRange, setPriceRange] = useState([0, 100000]);
+
+  useEffect(() => {
+    setPriceRange((prev) =>
+      prev[1] >= maxProductPrice || prev[1] === 100000
+        ? [prev[0], maxProductPrice]
+        : prev
+    );
+  }, [maxProductPrice]);
+
+  // Fetch dynamic products from backend API once (optional fallback to Product.json)
+  useEffect(() => {
+    let active = true;
+    fetch(`${API}/products`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (active && d.success && d.data && d.data.length > 0) {
+          setProductsList(d.data);
+        }
+      })
+      .catch((err) => {
+        console.error("API products fetch failed, using fallback Product.json", err);
+      });
+    return () => {
+      active = false;
+    };
+  }, [API]);
+
+  // Sync filter states with URL params
   useEffect(() => {
     const q = searchParams.get("search") || "";
     const cat = searchParams.get("category") || "";
@@ -49,40 +89,30 @@ const Products = () => {
     setCategoryFilter(cat);
     setPartnerFilter(part);
     if (q || cat || part) setCurrentPage(1);
-
-    // Fetch dynamic products from backend API (optional fallback)
-    setLoadingProducts(true);
-    fetch(`${API}/products`)
-      .then((r) => r.json())
-      .then((d) => {
-        if (d.success && d.data && d.data.length > 0) {
-          setProductsList(d.data);
-        } else {
-          setProductsList(products);
-        }
-      })
-      .catch((err) => {
-        console.error("API products fetch failed, using fallback Product.json", err);
-        setProductsList(products);
-      })
-      .finally(() => setLoadingProducts(false));
   }, [searchParams]);
-  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
-  const [priceRange, setPriceRange] = useState([0, 10000]);
 
   /* ================= FILTER + SORT ================= */
   const filteredProducts = useMemo(() => {
+    const getEffectivePrice = (p) => {
+      const val = p.discountPrice ?? p.price;
+      return typeof val === "number" && !Number.isNaN(val) ? val : null;
+    };
+
     let data = [...productsList];
 
     if (search) {
-      data = data.filter((p) =>
-        p.name.toLowerCase().includes(search.toLowerCase())
+      const q = search.toLowerCase();
+      data = data.filter(
+        (p) =>
+          (p.name || "").toLowerCase().includes(q) ||
+          (p.brand || "").toLowerCase().includes(q) ||
+          getCategoryName(p.category).toLowerCase().includes(q)
       );
     }
 
     // Only filter when a category is actually selected
     if (categoryFilter !== "") {
-      data = data.filter((p) => p.category === categoryFilter);
+      data = data.filter((p) => matchesCategory(p.category, categoryFilter));
     }
 
     // Only filter when a partner is actually selected
@@ -90,16 +120,34 @@ const Products = () => {
       data = data.filter((p) => (p.partner || "Amazon").toLowerCase() === partnerFilter.toLowerCase());
     }
 
-    data = data.filter(
-      (p) => p.price >= priceRange[0] && p.price <= priceRange[1]
-    );
+    const isDefaultPriceRange =
+      priceRange[0] === 0 && priceRange[1] >= maxProductPrice;
+    if (!isDefaultPriceRange) {
+      data = data.filter((p) => {
+        const val = getEffectivePrice(p);
+        return val !== null && val >= priceRange[0] && val <= priceRange[1];
+      });
+    }
 
-    if (sort === "price") data.sort((a, b) => a.price - b.price);
-    if (sort === "rating") data.sort((a, b) => b.rating - a.rating);
-    if (sort === "name") data.sort((a, b) => a.name.localeCompare(b.name));
+    if (sort === "price") {
+      data.sort(
+        (a, b) =>
+          (getEffectivePrice(a) ?? Infinity) - (getEffectivePrice(b) ?? Infinity)
+      );
+    }
+    if (sort === "rating") {
+      data.sort(
+        (a, b) =>
+          (typeof b.rating === "number" ? b.rating : -1) -
+          (typeof a.rating === "number" ? a.rating : -1)
+      );
+    }
+    if (sort === "name") {
+      data.sort((a, b) => (a.name || "").localeCompare(b.name || ""));
+    }
 
     return data;
-  }, [productsList, search, categoryFilter, partnerFilter, sort, priceRange]);
+  }, [productsList, search, categoryFilter, partnerFilter, sort, priceRange, maxProductPrice]);
 
   const totalPages = Math.ceil(filteredProducts.length / ITEMS_PER_PAGE);
   const paginatedProducts = filteredProducts.slice(
@@ -122,6 +170,13 @@ const Products = () => {
   const handleCategorySelect = (value) => {
     setCategoryFilter(value);
     setCurrentPage(1);
+    const next = new URLSearchParams(searchParams);
+    if (value) {
+      next.set("category", value);
+    } else {
+      next.delete("category");
+    }
+    setSearchParams(next);
   };
 
   /* ================= ACTIVE FILTERS ================= */
@@ -131,23 +186,25 @@ const Products = () => {
     partnerFilter !== "" ||
     sort !== "name" ||
     priceRange[0] > 0 ||
-    priceRange[1] < 10000;
+    priceRange[1] < maxProductPrice;
 
   const clearAllFilters = () => {
     setSearch("");
     setCategoryFilter("");
     setPartnerFilter("");
     setSort("name");
-    setPriceRange([0, 10000]);
+    setPriceRange([0, maxProductPrice]);
     setCurrentPage(1);
     setSearchParams(new URLSearchParams());
   };
+
+  const activeCategoryKey = resolveCategoryKey(categoryFilter);
 
   /* ================= REUSABLE: CATEGORY PILL ================= */
   const CategoryPill = ({ cat, isAll = false, size = "lg" }) => {
     const isActive = isAll
       ? categoryFilter === ""
-      : categoryFilter === cat.key;
+      : activeCategoryKey === cat.key;
 
     const dim = size === "lg" ? "w-20 h-20" : "w-16 h-16";
 
@@ -414,10 +471,10 @@ const Products = () => {
                 <input
                   type="range"
                   min="0"
-                  max="10000"
-                  value={priceRange[1]}
+                  max={maxProductPrice}
+                  value={Math.min(priceRange[1], maxProductPrice)}
                   onChange={(e) =>
-                    setPriceRange([priceRange[0], parseInt(e.target.value)])
+                    setPriceRange([priceRange[0], parseInt(e.target.value, 10)])
                   }
                   className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer"
                 />
@@ -431,8 +488,7 @@ const Products = () => {
 
                 {categoryFilter !== "" && (
                   <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-gray-100 text-gray-700 rounded-full text-xs font-medium">
-                    {categories.find((c) => c.key === categoryFilter)?.name ||
-                      categoryFilter}
+                    {getCategoryName(categoryFilter)}
                     <button onClick={() => handleCategorySelect("")}>
                       <X size={12} className="text-gray-500 hover:text-gray-700" />
                     </button>
@@ -498,7 +554,7 @@ const Products = () => {
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             <CategoryPill isAll size="lg" />
-            {categories.slice(0, 15).map((cat) => (
+            {categories.map((cat) => (
               <CategoryPill key={cat.key} cat={cat} size="lg" />
             ))}
             <ViewAllButton size="lg" />
@@ -529,7 +585,7 @@ const Products = () => {
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             <CategoryPill isAll size="sm" />
-            {categories.slice(0, 15).map((cat) => (
+            {categories.map((cat) => (
               <CategoryPill key={cat.key} cat={cat} size="sm" />
             ))}
             <ViewAllButton size="sm" />
@@ -559,8 +615,7 @@ const Products = () => {
             <span className="text-gray-600">
               {" "}in{" "}
               <span className="font-medium">
-                {categories.find((c) => c.key === categoryFilter)?.name ||
-                  categoryFilter}
+                {getCategoryName(categoryFilter)}
               </span>
             </span>
           )}
@@ -593,16 +648,19 @@ const Products = () => {
                   : "flex flex-col gap-4"
               }
             >
-              {paginatedProducts.map((product) => (
-                <ProductCard
-                  key={product.id}
-                  product={product}
-                  favorites={favorites}
-                  toggleFavorite={toggleFavorite}
-                  onClick={() => navigate(`/products/${product.id}`)}
-                  onAddToCart={() => addToCart(product.id, 1)}
-                />
-              ))}
+              {paginatedProducts.map((product) => {
+                const pid = product.id || product._id;
+                return (
+                  <ProductCard
+                    key={pid}
+                    product={product}
+                    favorites={favorites}
+                    toggleFavorite={toggleFavorite}
+                    onClick={() => navigate(`/products/${pid}`)}
+                    onAddToCart={() => addToCart(pid, 1)}
+                  />
+                );
+              })}
             </div>
 
             {/* ---- PAGINATION ---- */}

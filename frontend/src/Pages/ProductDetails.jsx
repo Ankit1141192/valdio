@@ -8,6 +8,7 @@ import AddToCartButton from "../components/AddToCartButton";
 import ProductCard from "../components/ProductCard";
 import { useAuth } from "../context/AuthContext.jsx";
 import ShareIcon from "../assets/share.svg";
+import { matchesCategory } from "../config/categories";
 
 const WhatsAppIcon = ({ className }) => (
   <svg
@@ -41,7 +42,7 @@ const ProductDetails = () => {
 
   useEffect(() => {
     // Try to find the product in the local static list immediately
-    const found = products.find((p) => p.id === id);
+    const found = products.find((p) => p.id === id || p._id === id);
     if (found) {
       setProduct(found);
       if (found.colors) setSelectedColor(found.colors[0]);
@@ -88,16 +89,31 @@ const ProductDetails = () => {
 
   const isFavorited = favorites.has(product.id || product._id);
 
-  const originalPrice = product.price;
-  const discountedPrice = product.discountPrice ?? product.price;
+  const originalPrice =
+    typeof product.price === "number" && !Number.isNaN(product.price)
+      ? product.price
+      : null;
+  const rawDiscounted = product.discountPrice ?? product.price;
+  const discountedPrice =
+    typeof rawDiscounted === "number" && !Number.isNaN(rawDiscounted)
+      ? rawDiscounted
+      : null;
 
   const discountPercentage =
+    originalPrice !== null &&
+    discountedPrice !== null &&
+    originalPrice > 0 &&
     originalPrice > discountedPrice
       ? Math.round(((originalPrice - discountedPrice) / originalPrice) * 100)
       : 0;
 
+  const hasRating =
+    typeof product.rating === "number" && !Number.isNaN(product.rating);
+
   const similarProducts = products.filter(
-    (p) => p.category === product.category && p.id !== (product.id || product._id)
+    (p) =>
+      matchesCategory(p.category, product.category) &&
+      (p.id || p._id) !== (product.id || product._id)
   );
 
   const handleAddToCart = () => {
@@ -216,19 +232,27 @@ const ProductDetails = () => {
 
             {/* Rating */}
             <div className="flex items-center gap-2 mb-6">
-              {[...Array(5)].map((_, i) => (
-                <Star
-                  key={i}
-                  className={`w-4 h-4 ${
-                    i < Math.floor(product.rating)
-                      ? "fill-amber-400 text-amber-400"
-                      : "text-slate-200"
-                  }`}
-                />
-              ))}
-              <span className="text-[10px] font-black tracking-widest uppercase text-slate-400">
-                {product.rating} Rating
-              </span>
+              {hasRating ? (
+                <>
+                  {[...Array(5)].map((_, i) => (
+                    <Star
+                      key={i}
+                      className={`w-4 h-4 ${
+                        i < Math.floor(product.rating)
+                          ? "fill-amber-400 text-amber-400"
+                          : "text-slate-200"
+                      }`}
+                    />
+                  ))}
+                  <span className="text-[10px] font-black tracking-widest uppercase text-slate-400">
+                    {product.rating} Rating
+                  </span>
+                </>
+              ) : (
+                <span className="text-[10px] font-black tracking-widest uppercase text-slate-400">
+                  New Arrival
+                </span>
+              )}
             </div>
 
             {/* Title */}
@@ -239,14 +263,22 @@ const ProductDetails = () => {
             {/* Price */}
             <div className="flex items-end gap-6 mb-12">
               <div className="flex items-center gap-4">
-                {discountPercentage > 0 && (
-                  <span className="text-lg text-slate-400 line-through font-medium">
-                    ₹{originalPrice.toLocaleString()}
+                {discountedPrice !== null ? (
+                  <>
+                    {discountPercentage > 0 && (
+                      <span className="text-lg text-slate-400 line-through font-medium">
+                        ₹{originalPrice.toLocaleString()}
+                      </span>
+                    )}
+                    <span className="text-5xl font-black text-slate-950">
+                      ₹{discountedPrice.toLocaleString()}
+                    </span>
+                  </>
+                ) : (
+                  <span className="text-2xl font-black text-primary">
+                    Check live price on {product.partner || "Amazon"}
                   </span>
                 )}
-                <span className="text-5xl font-black text-slate-950">
-                  ₹{discountedPrice.toLocaleString()}
-                </span>
               </div>
 
               {discountPercentage > 0 && (
@@ -268,7 +300,12 @@ const ProductDetails = () => {
                 <span className="text-xl">💰</span>
                 <div>
                   <p className="text-xs font-bold text-slate-800">
-                    Cashback Eligible: <span className="text-emerald-600 font-black text-sm">Earn ₹{Math.round((product.discountPrice ?? product.price) * 0.05)}</span>
+                    Cashback Eligible:{" "}
+                    <span className="text-emerald-600 font-black text-sm">
+                      {discountedPrice !== null
+                        ? `Earn ₹${Math.round(discountedPrice * 0.05)}`
+                        : "Earn up to 5%"}
+                    </span>
                   </p>
                   <p className="text-[10px] text-slate-400 font-semibold uppercase mt-0.5">
                     Automatically credited to your wallet upon checkout from {product.partner || "Amazon"}

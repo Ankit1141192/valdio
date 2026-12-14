@@ -17,8 +17,8 @@ const CategoriesSection = () => {
         <div className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5">
           {categories.map((cat) => (
             <Link
-              key={cat.name}
-              to={`/products?category=${encodeURIComponent(cat.name)}`}
+              key={cat.key || cat.name}
+              to={`/products?category=${encodeURIComponent(cat.key || cat.name)}`}
               className="group rounded-2xl overflow-hidden border border-gray-200 bg-white hover:shadow-lg transition"
             >
               <div className="relative h-28 sm:h-32">
