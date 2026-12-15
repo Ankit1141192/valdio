@@ -54774,6 +54774,102 @@
     "Flat Dosa Tawa",
     "Lifetime Warranty"
   ]
+},
+
+{
+  "id": "healthyhey-glucosamine-chondroitin-msm-300-capsules",
+  "name": "HealthyHey Glucosamine Chondroitin MSM Bone & Joint Support - 300 Capsules",
+  "brand": "HealthyHey",
+  "category": "Health & Personal Care",
+  "subCategory": "Bone & Joint Health Supplements",
+  "price": 1871,
+  "discountPrice": 1871,
+  "discountRate": 47,
+  "mrp": 3559,
+  "rating": 4.1,
+  "reviews": 195,
+  "shortLink": "https://link.amazon/B066fpeOF",
+  "fullLink": "https://www.amazon.in/gp/product/B09QT3BCGN?smid=A34IIKDE0CKQVF&psc=1&linkCode=ll2&tag=valdio-21&linkId=723b3974648a9f491f8c117d804ca825&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/617YB2dFg7L._SL1254_.jpg",
+  "description": "HealthyHey Glucosamine Chondroitin MSM is an adult bone and joint support supplement combining glucosamine HCl, chondroitin sulphate and MSM. Each six-capsule serving provides 4000 mg of combined ingredients to support joint and cartilage health, mobility and flexibility alongside a balanced diet and active lifestyle. The bottle contains 300 capsules, providing 50 servings at the recommended six-capsule daily use.",
+  "features": [
+    "4000 mg combined ingredients per six-capsule serving",
+    "Contains glucosamine HCl, chondroitin sulphate and MSM",
+    "2000 mg glucosamine HCl per serving",
+    "1000 mg chondroitin sulphate 90% per serving",
+    "1000 mg MSM per serving",
+    "300 capsules per bottle",
+    "50 servings per pack",
+    "Supports joint and cartilage health",
+    "Supports mobility and flexibility",
+    "Manufactured in Mumbai, India",
+    "Non-vegetarian formula containing crustacean"
+  ],
+  "productDetails": {
+    "form": "Capsules",
+    "quantity": "300 capsules",
+    "servingSize": "6 capsules",
+    "servingsPerContainer": 50,
+    "totalCombinedIngredientsPerServing": "4000 mg",
+    "glucosamineHClPerServing": "2000 mg",
+    "chondroitinSulphatePerServing": "1000 mg",
+    "chondroitinSulphateStrength": "90%",
+    "msmPerServing": "1000 mg",
+    "dietaryType": "Non-vegetarian",
+    "allergenInformation": "Contains crustacean",
+    "intendedAgeGroup": "Adults",
+    "manufacturer": "HealthyHey Foods LLP",
+    "manufacturingLocation": "Mumbai, India",
+    "useBy": "02 February 2028"
+  },
+  "recommendedUses": [
+    "Bone and joint support",
+    "Joint and cartilage health",
+    "Mobility support",
+    "Flexibility support"
+  ],
+  "usageInstructions": [
+    "Take six capsules daily with a meal.",
+    "Alternatively, use as suggested by a healthcare professional.",
+    "The pack provides 50 servings at six capsules per day."
+  ],
+  "availableVariants": [],
+  "offers": {
+    "limitedTimeDeal": true,
+    "couponDiscount": "10%",
+    "couponValue": 187.10,
+    "amazonPayICICICreditCardCashback": 50,
+    "amazonPayUPICashback": 25,
+    "subscribeAndSaveCashback": "₹50 now and ₹50 on each of the next two auto-deliveries",
+    "noCostEMI": true
+  },
+  "deliveryInfo": {
+    "fulfillment": "Amazon Fulfilled",
+    "delivery": "Free Delivery",
+    "payOnDelivery": true,
+    "returnPolicy": "Non-Returnable"
+  },
+  "safetyInformation": {
+    "containsCrustacean": true,
+    "dietaryType": "Non-vegetarian",
+    "medicationPrecaution": "Consult a healthcare professional if you take medication.",
+    "servingInformation": "4000 mg combined ingredients refers to the six-capsule serving, not one capsule.",
+    "labelPrecaution": "Read the full product label and precautions before use."
+  },
+  "tags": [
+    "HealthyHey",
+    "Glucosamine",
+    "Chondroitin",
+    "MSM",
+    "Joint Support",
+    "Bone Health",
+    "Cartilage Health",
+    "Mobility Support",
+    "Flexibility",
+    "Adult Supplement",
+    "300 Capsules",
+    "Non-Vegetarian"
+  ]
 }
 
 
