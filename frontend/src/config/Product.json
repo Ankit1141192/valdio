@@ -55114,6 +55114,126 @@
     "Unscented Cleaner",
     "1 Litre Pack of 2"
   ]
+},
+
+{
+  "id": "healthsense-chef-mate-ks-63-kitchen-weighing-scale",
+  "name": "HealthSense Weight Machine for Kitchen, Kitchen Food Weighing Scale Chef-Mate KS 63",
+  "brand": "HealthSense",
+  "category": "Home & Kitchen",
+  "subCategory": "Digital Kitchen Weighing Scales",
+  "price": 699,
+  "discountPrice": 699,
+  "discountRate": 59,
+  "mrp": 1700,
+  "rating": 4.3,
+  "reviews": 10346,
+  "shortLink": "https://link.amazon/B0ga9XauX",
+  "fullLink": "https://www.amazon.in/gp/product/B093ZZVMVW?smid=A2GTG1HPYW8M2P&th=1&linkCode=ll2&tag=valdio-21&linkId=521a2d62da2c717996611e0ffa951dcc&ref_=as_li_ss_tl",
+  "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514O+8dFrhL._SL1080_.jpg",
+  "description": "HealthSense Chef-Mate KS 63 digital kitchen weighing scale is designed for weighing food ingredients for cooking, baking, health and fitness. It features high-precision sensors, a bright LCD display, touch buttons and a tare function for measuring ingredients without including the weight of the container. It supports multiple measurement units and has a weighing range of 1 g to 5000 g. Two AAA batteries are included, along with a 1-year offsite service warranty against manufacturing defects.",
+  "features": [
+    "High-precision sensors for accurate measurements",
+    "Weighing range from 1 g to 5000 g",
+    "Measures in grams, millilitres (water), millilitres (milk), lb:oz and fl oz",
+    "Tare function for measuring ingredients without container weight",
+    "Bright LCD display with large fonts",
+    "Touch buttons for easy operation",
+    "Separate unit conversion and On/Off/Tare buttons",
+    "Auto-Off feature for power saving",
+    "Low battery indicator",
+    "Error indicator",
+    "Two AAA batteries included",
+    "Battery life of more than 6 months under the stated usage conditions",
+    "1-year offsite service warranty"
+  ],
+  "productDetails": {
+    "model": "Chef-Mate KS 63",
+    "productType": "Digital Kitchen Weighing Scale",
+    "colour": "White & Black",
+    "weighingCapacity": "5000 g",
+    "minimumMeasurement": "1 g",
+    "measurementUnits": [
+      "g",
+      "ml (water)",
+      "ml (milk)",
+      "lb:oz",
+      "fl oz"
+    ],
+    "display": "LCD",
+    "tareFunction": true,
+    "autoOff": true,
+    "batteryType": "AAA",
+    "batteriesIncluded": 2,
+    "batteryLifeClaim": "More than 6 months when used twice a day",
+    "warranty": "1 year offsite service warranty against manufacturing defects"
+  },
+  "recommendedUses": [
+    "Kitchen food weighing",
+    "Cooking and recipe preparation",
+    "Home baking",
+    "Measuring food ingredients",
+    "Health and fitness food portion measurement"
+  ],
+  "usageInstructions": [
+    "Place the weighing scale on a stable, flat surface.",
+    "Switch on the scale and select the required measurement unit.",
+    "Place the ingredient directly on the scale or use a container.",
+    "Press the TARE button to reset the display to zero after placing an empty container.",
+    "Add ingredients to the container to measure their net weight.",
+    "Replace the batteries when the low battery indicator appears."
+  ],
+  "availableVariants": [
+    {
+      "colour": "White & Black",
+      "price": 699,
+      "mrp": 1700,
+      "discountRate": 59
+    },
+    {
+      "colour": "Silver",
+      "price": 599,
+      "mrp": 1200,
+      "discountRate": 50
+    },
+    {
+      "colour": "Grey",
+      "price": 898,
+      "mrp": 1400,
+      "discountRate": 36
+    }
+  ],
+  "offers": {
+    "amazonPayICICICreditCardCashback": 20,
+    "ICICIBankCreditCardDiscount": 5,
+    "amazonPayUPICashback": 25
+  },
+  "deliveryInfo": {
+    "fulfillment": "Amazon Fulfilled",
+    "delivery": "Free Delivery",
+    "payOnDelivery": true,
+    "returnPolicy": "10-day Replacement"
+  },
+  "safetyInformation": {
+    "usagePrecaution": "Place the scale on a stable, flat surface before weighing.",
+    "measurementNote": "Millilitre measurements are listed separately for water and milk.",
+    "warrantyNote": "The 1-year warranty covers manufacturing defects and is provided as offsite service."
+  },
+  "tags": [
+    "HealthSense",
+    "Chef-Mate KS 63",
+    "Kitchen Weighing Scale",
+    "Digital Food Scale",
+    "Food Weight Machine",
+    "Kitchen Scale",
+    "Baking Scale",
+    "Cooking Accessories",
+    "Tare Function",
+    "LCD Display",
+    "5000g Capacity",
+    "1g Accuracy Range",
+    "Health and Fitness"
+  ]
 }
 
 
